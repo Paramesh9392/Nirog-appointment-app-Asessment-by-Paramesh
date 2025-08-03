@@ -1,0 +1,15 @@
+.landing-page {
+  width: 100vw;
+  padding: 1rem;
+  margin: auto;
+  background-color: #282C34;
+  padding: 80px;
+}
+.card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+.text {
+  color: white;
+}
